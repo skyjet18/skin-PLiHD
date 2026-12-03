@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <skin>
 	<screen name="OpenATVInformationTemplate">
-		<widget name="information" position="780,105" size="1110,900" font="Regular;28" splitPosition="900" scrollbarMode="showOnDemand" transparent="1"/>
+		<widget name="information" position="780,105" size="1110,900" font="Regular;28" splitPosition="500" scrollbarMode="showOnDemand" transparent="1"/>
 	</screen>
 
 	<screen name="Information" position="fill" flags="wfNoBorder">

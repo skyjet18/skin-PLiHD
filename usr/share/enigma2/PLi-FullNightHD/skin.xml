@@ -23,7 +23,7 @@
 		<alias name="FileList" font="Regular" size="28" height="38"/>
 		<alias name="FileListMulti" font="Regular" size="28" height="38"/>
 		<alias name="PluginBrowser0" font="Regular" size="32" height="76"/>
-		<alias name="PluginBrowser1" font="Regular" size="22"/>
+		<alias name="PluginBrowser1" font="Regular" size="18"/>
 		<alias name="ServiceInfo" font="Regular" size="30" height="45"/>
 		<alias name="SelectionList" font="Regular" size="30" height="45"/>
 		<alias name="ImsSelectionList" font="Regular" size="28" height="30"/>
@@ -99,6 +99,7 @@
 
 	<parameters>
 		<parameter name="ConfigListSlider" value="22,3"/>
+		<parameter name="ConfigListSeperator" value="480"/>
 		<parameter name="ChoicelistName" value="68,2,1000,36"/>
 		<parameter name="ChoicelistNameSingle" value="10,2,1000,36"/>
 		<parameter name="ExpandableListIcon" value="0,0,55,38"/>
@@ -132,6 +133,7 @@
 
 	<windowstyle id="0" type="skinned">
 		<title offset="40,5" font="Regular;32"/>
+		<configList entryLeftOffset="15" headerLeftOffset="5" indentSize="20" headerFont="Regular;28" valueFont="Regular;24"/>
 		<color name="Background" color="background"/>
 		<color name="LabelForeground" color="foreground"/>
 		<color name="ListboxBackground" color="background"/>
@@ -695,7 +697,7 @@
 	<screen name="Setup" title="Setup" position="fill" flags="wfNoBorder">
 		<panel name="PigTemplate"/>
 		<panel name="VKeyIconPanel"/>
-		<!--widget name="HelpWindow" pixmap="buttons/vkey_icon.png" position="75,615" zPosition="1" size="1,1" transparent="1" alphatest="on" /-->
+		<widget name="HelpWindow" position="76,615" size="1,1" alphatest="blend" conditional="HelpWindow" transparent="1" zPosition="+1"/>
 		<widget name="config" position="780,100" size="1110,912" itemHeight="38" font="Regular;28" scrollbarMode="showOnDemand"/>
 		<widget name="footnote" position="30,930" size="720,35" font="Regular;26" valign="center" transparent="1"/>
 		<widget name="description" position="30,570" size="720,355" font="Regular;30" valign="top"/>
