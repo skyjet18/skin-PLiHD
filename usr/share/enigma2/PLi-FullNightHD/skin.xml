@@ -2132,6 +2132,28 @@ self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth) // 2, orgpos.y() + 
 
 	<!-- Language selection -->
 
+	<screen name="LocaleSelection" title="Locale/Language Selection" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<panel name="KeyHelpLTemplate"/>
+		<panel name="KeyMenuTemplate"/>
+		<panel name="KeyInfoTemplate"/>
+		<widget name="icons" position="0,0" size="30,27" pixmaps="icons/lock_off.png,icons/lock_on.png,icons/lock_error.png" alphatest="blend"/>
+		<widget source="locales" render="Listbox" position="780,105" size="1110,900" enableWrapAround="1" scrollbarMode="showOnDemand">
+			<templates>
+				<template name="Default" fonts="Regular;28" itemHeight="45">
+					<mode name="default">
+						<pixmap index="Flag" position="10,7" size="60,30" alpha="blend" scale="centerScaled"/>
+						<text index="Native" position="90,0" size="310,45" font="0" verticalAlignment="center"/>
+						<text index="Name" position="410,0" size="350,45" font="0" verticalAlignment="center"/>
+						<text index="Package" position="770,0" size="245,45" font="0" verticalAlignment="center"/>
+						<pixmap index="Status" position="1035,9" size="30,27" alpha="blend" scale="centerScaled"/>
+					</mode>
+				</template>
+			</templates>
+		</widget>
+		<widget source="description" render="Label" position="30,570" size="720,355" font="Regular;30" valign="top" transparent="1"/>
+	</screen>
+
 	<screen name="LanguageSelection" title="Language selection" position="fill" flags="wfNoBorder">
 		<panel name="PigTemplate"/>
 		<widget source="languages" render="Listbox" position="780,99" size="1110,918" scrollbarMode="showOnDemand" >
