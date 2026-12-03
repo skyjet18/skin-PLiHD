@@ -31,6 +31,27 @@
 		<widget name="picture" position="780,165" size="1110,780" alphatest="blend" scaleFlags="scaleCenter" transparent="1"/>
 	</screen>
 
+	<screen name="CronTimers" title="Cron Manager" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="lab1" position="30,540" size="300,38" font="Regular;30" transparent="1" zPosition="1"/>
+		<widget name="labactive" position="330,540" size="420,38" font="Regular;30" foregroundColor="green" transparent="1" zPosition="1"/>
+		<widget name="labdisabled" position="330,540" size="420,38" font="Regular;30" foregroundColor="red" transparent="1" zPosition="1"/>
+		<widget name="lab2" position="30,585" size="300,38" font="Regular;30" transparent="1" zPosition="1"/>
+		<widget name="labrun" position="330,585" size="420,38" font="Regular;30" foregroundColor="green" transparent="1" zPosition="1"/>
+		<widget name="labstop" position="330,585" size="420,38" font="Regular;30" foregroundColor="red" transparent="1" zPosition="1"/>
+		<widget name="key" position="30,650" size="720,120" font="Regular;28" transparent="1" zPosition="1"/>
+		<widget source="list" render="Listbox" position="780,100" size="1110,912" scrollbarMode="showOnDemand" transparent="1">
+			<convert type="TemplatedMultiContent">
+	{"template": [
+			MultiContentEntryText(pos = (10,0), size = (1090,38), font = 0, flags = RT_HALIGN_LEFT | RT_VALIGN_CENTER, text = 0),
+		],
+	"fonts": [gFont("Regular",28)],
+	"itemHeight": 38
+	}
+			</convert>
+		</widget>
+	</screen>
+
 	<screen name="NetworkOverview" title="Network Overview" position="fill" flags="wfNoBorder">
 		<panel name="PigLessTemplate"/>
 		<widget source="adapterList" render="Listbox" position="30,105" size="1860,420" scrollbarMode="showOnDemand">
