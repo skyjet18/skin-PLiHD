@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<skin>
+	<screen name="OpenATVInformationTemplate">
+		<widget name="information" position="780,105" size="1110,900" font="Regular;28" splitPosition="900" scrollbarMode="showOnDemand" transparent="1"/>
+	</screen>
+
+	<screen name="Information">
+		<panel name="PigLessTemplate"/>
+		<panel name="OpenATVInformationTemplate"/>
+	</screen>
+
+	<screen name="InformationSystem">
+		<panel name="Information"/>
+	</screen>
+
+	<screen name="InformationDistribution">
+		<panel name="Information"/>
+	</screen>
+
+	<screen name="InformationCommit">
+		<panel name="Information"/>
+	</screen>
+
+	<screen name="InformationDebug">
+		<panel name="Information"/>
+	</screen>
+
+	<screen name="InformationPicture">
+		<panel name="PigLessTemplate"/>
+		<widget name="name" position="780,105" size="1110,45" font="Regular;28" halign="center" transparent="1"/>
+		<widget name="picture" position="780,165" size="1110,780" alphatest="blend" scaleFlags="scaleCenter" transparent="1"/>
+	</screen>
+
+	<screen name="NetworkOverview" title="Network Overview" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<widget source="adapterList" render="Listbox" position="30,105" size="1860,420" scrollbarMode="showOnDemand">
+			<template name="Default" fonts="Regular;26,Regular;22,Regular;20" itemHeight="72">
+				<rowtemplate>
+					<text index="AdapterName" position="10,0" size="300,72" font="0" foregroundColor="grey" verticalAlignment="center"/>
+					<text index="StatusText" position="320,0" size="340,72" font="2" foregroundColor="grey" verticalAlignment="center"/>
+					<text index="MAC" position="670,0" size="270,72" font="2" foregroundColor="grey" verticalAlignment="center"/>
+					<text index="IPAddress" position="950,0" size="280,72" font="2" foregroundColor="grey" verticalAlignment="center"/>
+					<text index="Gateway" position="1240,0" size="280,72" font="2" foregroundColor="grey" verticalAlignment="center"/>
+					<text index="Speed" position="1530,0" size="250,72" font="2" foregroundColor="grey" verticalAlignment="center"/>
+				</rowtemplate>
+				<rowtemplate>
+					<text index="AdapterName" position="10,0" size="300,72" font="0" verticalAlignment="center"/>
+					<text index="AdapterType" position="10,43" size="300,25" font="2" foregroundColor="grey" verticalAlignment="center"/>
+					<text index="StatusText" position="320,0" size="340,35" font="1" foregroundColor="+StatusColor" foregroundColorSelected="+StatusColorSelected" verticalAlignment="center"/>
+					<text index="ConnectionText" position="320,37" size="340,30" font="2" foregroundColor="grey" verticalAlignment="center"/>
+					<text index="MAC" position="670,0" size="270,72" font="2" verticalAlignment="center"/>
+					<text index="IPAddress" position="950,0" size="280,72" font="2" verticalAlignment="center"/>
+					<text index="Gateway" position="1240,0" size="280,72" font="2" verticalAlignment="center"/>
+					<text index="Speed" position="1530,0" size="250,72" font="2" verticalAlignment="center"/>
+				</rowtemplate>
+			</template>
+		</widget>
+		<widget source="savedLabel" render="Label" position="30,540" size="1860,42" font="Regular;24" foregroundColor="grey" transparent="1" valign="center">
+			<convert type="ConditionalShowHide"/>
+		</widget>
+		<widget source="savedList" render="Listbox" position="30,590" size="1860,415" scrollbarMode="showOnDemand">
+			<template name="Default" fonts="Regular;24,Regular;20" itemHeight="54">
+				<rowtemplate>
+					<text index="SSID" position="10,0" size="420,54" font="0" foregroundColor="grey" verticalAlignment="center"/>
+					<text index="BSSID" position="440,0" size="330,54" font="1" foregroundColor="grey" verticalAlignment="center"/>
+					<text index="Frequency" position="780,0" size="190,54" font="1" foregroundColor="grey" verticalAlignment="center"/>
+					<text index="Channel" position="980,0" size="150,54" font="1" foregroundColor="grey" verticalAlignment="center"/>
+					<text index="Encryption" position="1140,0" size="360,54" font="1" foregroundColor="grey" verticalAlignment="center"/>
+					<text index="StatusText" position="1510,0" size="320,54" font="1" foregroundColor="grey" verticalAlignment="center"/>
+				</rowtemplate>
+				<rowtemplate>
+					<text index="SSID" position="10,0" size="420,54" font="0" verticalAlignment="center"/>
+					<text index="BSSID" position="440,0" size="330,54" font="1" verticalAlignment="center"/>
+					<text index="Frequency" position="780,0" size="190,54" font="1" verticalAlignment="center"/>
+					<text index="Channel" position="980,0" size="150,54" font="1" verticalAlignment="center"/>
+					<text index="Encryption" position="1140,0" size="360,54" font="1" verticalAlignment="center"/>
+					<text index="StatusText" position="1510,0" size="320,54" font="1" foregroundColor="+StatusColor" foregroundColorSelected="+StatusColorSelected" verticalAlignment="center"/>
+				</rowtemplate>
+			</template>
+		</widget>
+	</screen>
+
+	<screen name="NetworkWiFiScan" title="Wi-Fi Scan" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<widget source="list" render="Listbox" position="30,105" size="1860,855" scrollbarMode="showOnDemand">
+			<template name="Default" fonts="Regular;28,Regular;24" itemHeight="66">
+				<mode name="default">
+					<panel position="0,0" size="e,e" layout="horizontal">
+						<text index="Name" position="left" size="650,66" font="0" padding="8,0" verticalAlignment="center"/>
+						<text index="Percentage" position="left" size="180,66" font="1" horizontalAlignment="right" padding="8,0" verticalAlignment="center"/>
+						<text index="dBm" position="left" size="200,66" font="1" horizontalAlignment="right" padding="8,0" verticalAlignment="center"/>
+						<text index="Encryption" position="left" size="400,66" font="1" horizontalAlignment="center" padding="8,0" verticalAlignment="center"/>
+						<text index="Channel" position="left" size="180,66" font="1" horizontalAlignment="center" padding="8,0" verticalAlignment="center"/>
+						<text index="Frequency" position="right" size="250,66" font="1" horizontalAlignment="right" padding="8,0" verticalAlignment="center"/>
+					</panel>
+				</mode>
+			</template>
+		</widget>
+		<widget name="description" position="30,970" size="1860,40" font="Regular;24" transparent="1"/>
+	</screen>
+
+	<screen name="NetworkWiFiActivator" title="Wi-Fi Activator" position="center,center" size="900,300">
+		<widget name="status" position="30,30" size="840,180" font="Regular;28" halign="center" valign="center"/>
+		<widget source="key_red" render="Label" position="30,225" size="250,45" font="Regular;26" foregroundColor="red" halign="left" transparent="1">
+			<convert type="ConditionalShowHide"/>
+		</widget>
+	</screen>
+
+	<screen name="NetworkTest" title="Network Test" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<widget source="list" render="Listbox" position="210,150" size="1500,780" scrollbarMode="showNever" selection="false">
+			<template name="Default" fonts="Regular;28,Regular;28,Regular;24" itemHeight="90">
+				<mode name="default">
+					<text index="Glyph" position="10,15" size="60,60" font="0" foregroundColor="+Color" foregroundColorSelected="+Color" horizontalAlignment="center" verticalAlignment="center"/>
+					<text index="Label" position="90,15" size="420,60" font="1" verticalAlignment="center"/>
+					<text index="Result" position="540,15" size="390,60" font="1" foregroundColor="+Color" foregroundColorSelected="+Color" verticalAlignment="center"/>
+					<text index="Detail" position="950,15" size="500,60" font="2" verticalAlignment="center"/>
+				</mode>
+			</template>
+		</widget>
+	</screen>
+
+	<screen name="NetworkMountsOverview" title="Network Mounts Overview" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<widget source="mountList" render="Listbox" position="30,105" size="1860,900" scrollbarMode="showOnDemand">
+			<templates>
+				<template name="Default" fonts="Regular;28,Regular;24" itemHeight="75">
+					<mode name="default">
+						<text index="ShareName" position="0,0" size="850,42" font="0" padding="8,0" verticalAlignment="center"/>
+						<text index="Description" position="20,42" size="830,30" font="1" padding="8,0" foregroundColor="grey" verticalAlignment="center"/>
+						<text index="Mounted" position="900,0" size="400,75" font="0" padding="8,0" verticalAlignment="center"/>
+						<text index="Active" position="1320,0" size="450,75" font="0" horizontalAlignment="right" padding="8,0" verticalAlignment="center"/>
+					</mode>
+				</template>
+			</templates>
+		</widget>
+	</screen>
+
+	<screen name="NetworkShares" title="Network Shares Browser" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<widget source="list" render="Listbox" position="30,105" size="1860,850" scrollbarMode="showOnDemand">
+			<template name="Default" fonts="Regular;30,Regular;28,Regular;24" itemHeight="75">
+				<rowtemplate>
+					<text index="IPAddress" position="10,0" size="360,75" font="1" verticalAlignment="center"/>
+					<text index="NameUsername" position="390,0" size="1430,75" font="1" verticalAlignment="center"/>
+				</rowtemplate>
+				<rowtemplate>
+					<text index="Type" position="10,0" size="140,75" font="2" foregroundColor="grey" verticalAlignment="center"/>
+					<text index="Name" position="160,0" size="600,38" font="1" verticalAlignment="center"/>
+					<text index="Description" position="780,0" size="1040,38" font="2" verticalAlignment="center"/>
+					<text index="LocalPath" position="160,38" size="1660,37" font="2" foregroundColor="grey" verticalAlignment="center"/>
+				</rowtemplate>
+			</template>
+		</widget>
+		<widget name="description" position="30,970" size="1860,40" font="Regular;24" transparent="1"/>
+	</screen>
+
+	<screen name="NetworkLogScreen" title="Network Log" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<widget name="infotext" position="30,105" size="1860,900" font="Fixed;24" scrollbarMode="showOnDemand" transparent="1"/>
+	</screen>
+
+	<screen name="QuickMenu" title="Quick Launch Menu" position="center,center" size="1740,900">
+		<eLabel position="0,0" size="1740,900" backgroundColor="secondBG" zPosition="-1"/>
+		<widget source="mainlist" render="Listbox" position="30,30" size="540,750" backgroundColor="background" foregroundColor="foreground" backgroundColorSelected="selectedBG" foregroundColorSelected="selectedFG" itemHeight="75" scrollbarMode="showOnDemand">
+			<template name="Default" fonts="Regular;30,Regular;24" itemWidth="540" itemHeight="75">
+				<text index="Name" position="18,3" size="500,36" font="0" verticalAlignment="center"/>
+				<text index="Summary" position="18,40" size="500,30" font="1" verticalAlignment="center"/>
+				<pixmap index="Image" position="480,12" size="42,42" alpha="blend" scale="centerScaled"/>
+			</template>
+		</widget>
+		<widget source="sublist" render="Listbox" position="600,30" size="540,750" backgroundColor="background" foregroundColor="foreground" backgroundColorSelected="selectedBG" foregroundColorSelected="selectedFG" itemHeight="75" scrollbarMode="showOnDemand">
+			<template name="Default" fonts="Regular;30,Regular;24" itemWidth="540" itemHeight="75">
+				<text index="Name" position="18,3" size="500,36" font="0" verticalAlignment="center"/>
+				<text index="Summary" position="18,40" size="500,30" font="1" verticalAlignment="center"/>
+			</template>
+		</widget>
+		<widget name="description" position="1170,30" size="540,750" font="Regular;28" halign="center" valign="center" transparent="1"/>
+		<widget source="key_red" render="Label" position="30,810" size="360,60" backgroundColor="red" font="Regular;28" halign="center" valign="center">
+			<convert type="ConditionalShowHide"/>
+		</widget>
+		<widget source="key_green" render="Label" position="420,810" size="360,60" backgroundColor="green" font="Regular;28" halign="center" valign="center">
+			<convert type="ConditionalShowHide"/>
+		</widget>
+		<widget source="key_yellow" render="Label" position="810,810" size="360,60" backgroundColor="yellow" font="Regular;28" halign="center" valign="center">
+			<convert type="ConditionalShowHide"/>
+		</widget>
+	</screen>
+
+	<screen name="VideoSetup" title="Video Setup" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<widget name="config" position="780,105" size="1110,840" itemHeight="45" font="Regular;32" scrollbarMode="showOnDemand" enableWrapAround="1" transparent="1"/>
+		<widget name="description" position="780,950" size="1110,60" font="Regular;24" transparent="1"/>
+	</screen>
+
+	<screen name="DeviceManager" title="Device Manager" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<widget source="devicelist" render="Listbox" position="30,105" size="1860,750" scrollbarMode="showOnDemand">
+			<templates>
+				<template name="Default" fonts="Regular;28,Regular;32" itemHeight="48">
+					<mode name="default">
+						<text index="Device" position="45,0" size="400,48" font="0" verticalAlignment="center"/>
+						<text index="DeviceIndent" position="65,0" size="400,48" font="0" verticalAlignment="center"/>
+						<text index="Description" position="500,0" size="900,48" font="0" verticalAlignment="center"/>
+						<text index="Size" position="1420,0" size="400,48" font="0" horizontalAlignment="right" verticalAlignment="center"/>
+						<text index="PartitionSeparator" position="8,0" size="40,48" font="1" verticalAlignment="center"/>
+						<pixmap index="Image" position="0,0" size="42,42" alpha="blend" scale="centerScaled"/>
+					</mode>
+				</template>
+			</templates>
+		</widget>
+		<widget name="description" position="30,870" size="1860,135" font="Regular;26" valign="top" transparent="1"/>
+	</screen>
+
+	<screen name="SoftwareUpdate" title="Software Update" position="fill" flags="wfNoBorder">
+		<panel name="PigLessTemplate"/>
+		<widget name="package_text" position="30,105" size="500,45" font="Regular;28" halign="right" transparent="1"/>
+		<widget name="package_count" position="540,105" size="100,45" font="Regular;28" halign="left" transparent="1"/>
+		<widget name="feedmessage" position="1140,180" size="750,500" font="Regular;28" halign="center" valign="center" transparent="1"/>
+		<widget name="feedstatus_off" position="1140,105" size="750,45" font="Regular;24" transparent="1"/>
+		<widget name="feedstatus_red" position="1140,105" size="750,45" font="Regular;24" foregroundColor="red" transparent="1"/>
+		<widget name="feedstatus_yellow" position="1140,105" size="750,45" font="Regular;24" foregroundColor="yellow" transparent="1"/>
+		<widget name="feedstatus_green" position="1140,105" size="750,45" font="Regular;24" foregroundColor="green" transparent="1"/>
+		<widget name="activity" position="30,165" size="1050,8"/>
+		<widget source="list" render="Listbox" position="30,190" size="1050,800" scrollbarMode="showOnDemand" transparent="1">
+			<templates>
+				<template name="Default" fonts="Regular;28,Regular;22" itemHeight="72">
+					<mode name="default">
+						<text index="Package" position="10,0" size="730,38" font="0" verticalAlignment="center"/>
+						<text index="Versions" position="10,38" size="730,32" font="1" verticalAlignment="center"/>
+						<pixmap index="UpgradeIcon" position="760,8" size="60,54" alpha="blend" scale="centerScaled"/>
+						<pixmap index="Divider" position="0,68" size="1040,3" alpha="blend"/>
+					</mode>
+				</template>
+			</templates>
+		</widget>
+	</screen>
+</skin>
