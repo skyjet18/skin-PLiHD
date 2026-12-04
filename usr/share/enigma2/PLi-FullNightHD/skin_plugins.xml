@@ -1,5 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <skin>
+	<!-- openATV plugins -->
+
+	<screen name="AnimationSetupConfig" title="Animation Setup" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="config" position="780,100" size="1110,912" itemHeight="38" font="Regular;28" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="AnimationSetupScreen" title="Animation Setup" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget source="introduction" render="Label" position="30,540" size="720,100" font="Regular;30" transparent="1"/>
+		<widget name="list" position="780,100" size="1110,912" itemHeight="45" font="Regular;30" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="DirectoryBrowser" title="Directory browser" position="fill" flags="wfNoBorder">
+		<panel name="FileBrowser"/>
+	</screen>
+
+	<screen name="MediaPlayerDirectoryBrowser" title="Directory browser" position="fill" flags="wfNoBorder">
+		<panel name="DirectoryBrowser"/>
+	</screen>
+
+	<screen name="Swap" title="Swap Manager" position="fill" flags="wfNoBorder">
+		<panel name="Setup"/>
+	</screen>
+
+	<screen name="SwapManagerSetup" title="Swap Manager" position="fill" flags="wfNoBorder">
+		<panel name="Swap"/>
+	</screen>
+
+	<screen name="CutListContextMenu" title="Cut" position="fill" flags="wfNoBorder">
+		<panel name="MenuTemplate"/>
+		<widget source="title" render="Label" position="30,540" size="720,60" font="Regular;32" foregroundColor="secondFG" transparent="1"/>
+	</screen>
+
+	<screen name="CreateQuadPipChannelEntry" title="Quad PiP Channel Selection" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="list" position="780,100" size="1110,510" serviceItemHeight="45" serviceNameFont="Regular;32" serviceNumberFont="Regular;32" serviceInfoFont="Regular;28" scrollbarMode="showOnDemand"/>
+		<widget name="textChannels" position="780,630" size="1110,50" font="Regular;30" transparent="1"/>
+		<widget name="selectedList" position="780,690" size="720,300" itemHeight="45" font="Regular;28" scrollbarMode="showOnDemand"/>
+		<widget name="description" position="30,540" size="720,420" font="Regular;28" transparent="1"/>
+	</screen>
+
+	<screen name="QuadPiPChannelSelection" title="Quad PiP Channel Selection" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget source="ChannelList" render="Listbox" position="780,100" size="1110,900" scrollbarMode="showOnDemand">
+			<convert type="TemplatedMultiContent">
+				{"template": [
+					MultiContentEntryText(pos=(15, 0), size=(1060, 40), font=0, flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER, text=0),
+					MultiContentEntryText(pos=(45, 40), size=(1030, 32), font=1, flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER, text=1),
+					MultiContentEntryText(pos=(45, 72), size=(1030, 32), font=1, flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER, text=2),
+					MultiContentEntryText(pos=(45, 104), size=(1030, 32), font=1, flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER, text=3),
+					MultiContentEntryText(pos=(45, 136), size=(1030, 32), font=1, flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER, text=4)
+				], "fonts": [gFont("Regular", 30), gFont("Regular", 26)], "itemHeight": 180}
+			</convert>
+		</widget>
+	</screen>
+
+	<screen name="DiseqcTesterNimSelection" title="Select a tuner" position="fill" flags="wfNoBorder">
+		<panel name="NimSelection"/>
+	</screen>
+
+	<screen name="DiseqcTester" title="DiSEqC Tester" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget source="progress_list" render="Listbox" position="780,100" size="1110,600" scrollbarMode="showOnDemand">
+			<convert type="TemplatedMultiContent">
+				{"template": [
+					MultiContentEntryText(pos=(15, 0), size=(700, 45), font=0, flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER, text=1),
+					MultiContentEntryText(pos=(730, 0), size=(340, 45), font=0, flags=RT_HALIGN_RIGHT | RT_VALIGN_CENTER, text=2)
+				], "fonts": [gFont("Regular", 28)], "itemHeight": 45}
+			</convert>
+		</widget>
+		<widget name="Overall_progress" position="780,715" size="1110,40" font="Regular;28" transparent="1"/>
+		<widget source="overall_progress" render="Progress" position="780,760" size="1110,24" borderWidth="2"/>
+		<widget name="Progress" position="780,800" size="1110,40" font="Regular;28" transparent="1"/>
+		<widget source="sub_progress" render="Progress" position="780,845" size="1110,24" borderWidth="2"/>
+		<widget source="CmdText" render="Label" position="780,890" size="1110,100" font="Regular;28" transparent="1"/>
+		<widget name="Failed" position="30,550" size="500,45" font="Regular;28" transparent="1"/>
+		<widget source="failed_counter" render="Label" position="550,550" size="200,45" font="Regular;28" halign="right" transparent="1"/>
+		<widget name="Succeeded" position="30,610" size="500,45" font="Regular;28" transparent="1"/>
+		<widget source="succeeded_counter" render="Label" position="550,610" size="200,45" font="Regular;28" halign="right" transparent="1"/>
+		<widget name="With_errors" position="30,670" size="500,45" font="Regular;28" transparent="1"/>
+		<widget source="witherrors_counter" render="Label" position="550,670" size="200,45" font="Regular;28" halign="right" transparent="1"/>
+		<widget name="Not_tested" position="30,730" size="500,45" font="Regular;28" transparent="1"/>
+		<widget source="untestable_counter" render="Label" position="550,730" size="200,45" font="Regular;28" halign="right" transparent="1"/>
+	</screen>
+
+	<screen name="Programmlisten_Updater" title="Programmlisten Updater" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="description" position="30,540" size="720,220" font="Regular;30" transparent="1"/>
+		<widget name="update" position="30,780" size="720,60" font="Regular;28" transparent="1"/>
+		<widget name="MenuListSetting" position="780,100" size="1110,900" itemHeight="50" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="PU_Restore" title="Programmlisten Restore" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="ListSetting" position="780,100" size="1110,912" itemHeight="45" font="Regular;30" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="PU_History" title="Programmlisten History" position="fill" flags="wfNoBorder">
+		<panel name="BasicTemplate"/>
+		<widget name="History" position="30,100" size="1860,912" font="Regular;28" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="VideoClippingCoordinates" title="Video clipping setup" position="fill" backgroundColor="transparent" flags="wfNoBorder">
+		<eLabel position="585,320" size="750,330" backgroundColor="#60000000"/>
+		<widget name="config" position="600,335" size="720,300" itemHeight="45" font="Regular;30" backgroundColor="#60000000" transparent="1" zPosition="1"/>
+		<ePixmap pixmap="buttons/green.png" position="750,900" size="34,34" alphatest="blend"/>
+		<widget name="ok" position="795,895" size="200,45" font="Regular;28" transparent="1" valign="center"/>
+		<ePixmap pixmap="buttons/red.png" position="1020,900" size="34,34" alphatest="blend"/>
+		<widget name="cancel" position="1065,895" size="200,45" font="Regular;28" transparent="1" valign="center"/>
+	</screen>
+
+	<screen name="FileCommander" title="File Commander" position="fill" flags="wfNoBorder">
+		<panel name="BasicTemplate"/>
+		<panel name="KeyMenuInfoTemplate"/>
+		<widget source="headleft" render="Listbox" position="30,100" size="915,105" foregroundColor="secondFG" selection="0">
+			<templates>
+				<template name="Default" fonts="Regular;26" itemHeight="105">
+					<mode name="default">
+						<text index="PathName" position="0,0" size="915,65" font="0" verticalAlignment="center" wrap="on"/>
+						<text index="ModeSymbolic" position="0,65" size="190,40" font="0" verticalAlignment="center"/>
+						<text index="SizeScaled" position="200,65" size="180,40" font="0" horizontalAlignment="right" verticalAlignment="center"/>
+						<text index="TimeModified" position="415,65" size="500,40" font="0" horizontalAlignment="right" verticalAlignment="center"/>
+					</mode>
+				</template>
+			</templates>
+		</widget>
+		<widget name="listleft" position="30,215" size="915,725" scrollbarMode="showOnDemand"/>
+		<widget name="sortleft" position="30,950" size="915,45" font="Regular;25" foregroundColor="secondFG" halign="center"/>
+		<widget source="headright" render="Listbox" position="975,100" size="915,105" foregroundColor="secondFG" selection="0">
+			<templates>
+				<template name="Default" fonts="Regular;26" itemHeight="105">
+					<mode name="default">
+						<text index="PathName" position="0,0" size="915,65" font="0" verticalAlignment="center" wrap="on"/>
+						<text index="ModeSymbolic" position="0,65" size="190,40" font="0" verticalAlignment="center"/>
+						<text index="SizeScaled" position="200,65" size="180,40" font="0" horizontalAlignment="right" verticalAlignment="center"/>
+						<text index="TimeModified" position="415,65" size="500,40" font="0" horizontalAlignment="right" verticalAlignment="center"/>
+					</mode>
+				</template>
+			</templates>
+		</widget>
+		<widget name="listright" position="975,215" size="915,725" scrollbarMode="showOnDemand"/>
+		<widget name="sortright" position="975,950" size="915,45" font="Regular;25" foregroundColor="secondFG" halign="center"/>
+		<widget name="quickselect" position="30,215" size="915,725" font="Regular;100" foregroundColor="yellow" halign="center" valign="center" transparent="1" zPosition="2"/>
+		<widget name="status" position="30,900" size="1860,50" font="Regular;28" backgroundColor="secondBG" foregroundColor="secondFG" halign="center" valign="center" zPosition="3"/>
+	</screen>
+
+	<screen name="FileCommanderData" title="File Commander Data" position="fill" flags="wfNoBorder">
+		<panel name="BasicTemplate"/>
+		<widget name="data" position="30,100" size="1860,912" font="Regular;28" splitPosition="450" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="FileCommanderFileViewer" title="File Commander File Viewer" position="fill" flags="wfNoBorder">
+		<panel name="BasicTemplate"/>
+		<widget name="path" position="30,100" size="1860,55" font="Regular;28" foregroundColor="secondFG" valign="center" transparent="1"/>
+		<widget name="data" position="30,165" size="1860,840" font="Fixed;25" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="FileCommanderTextEditor" title="File Commander Text Editor" position="fill" flags="wfNoBorder">
+		<panel name="BasicTemplate"/>
+		<widget name="path" position="30,100" size="1500,55" font="Regular;28" foregroundColor="secondFG" valign="center" transparent="1"/>
+		<widget name="location" position="1545,100" size="345,55" font="Regular;28" foregroundColor="secondFG" halign="right" valign="center" transparent="1"/>
+		<widget name="data" position="30,165" size="1860,840" itemHeight="38" font="Fixed;25" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="FileCommanderImageViewer" title="File Commander Picture Viewer" position="fill" backgroundColor="black" flags="wfNoBorder">
+		<widget name="image" position="0,0" size="1920,1080" alphatest="on" zPosition="1"/>
+		<widget source="message" render="Label" position="30,1020" size="1750,45" font="Regular;28" foregroundColor="white" borderColor="black" borderWidth="2" transparent="1" noWrap="1" zPosition="2"/>
+		<widget name="status" pixmap="icons/record.png" position="1800,1025" size="30,30" alphatest="blend" scale="1" zPosition="2"/>
+		<widget name="icon" pixmap="icons/ico_mp_play.png" position="1845,1025" size="30,30" alphatest="blend" scale="1" zPosition="2"/>
+		<widget name="infolabels" position="30,30" size="390,900" font="Regular;26" foregroundColor="white" borderColor="black" borderWidth="2" halign="right" transparent="1" zPosition="3"/>
+		<widget name="infodata" position="435,30" size="1455,900" font="Regular;26" foregroundColor="white" borderColor="black" borderWidth="2" transparent="1" zPosition="3"/>
+	</screen>
+
 	<!-- PartnerBox -->
 
 	<screen name="CurrentRemoteTV" position="fill" flags="wfNoBorder"> <!--remote info -->
