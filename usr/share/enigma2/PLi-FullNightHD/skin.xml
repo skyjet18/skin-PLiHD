@@ -454,6 +454,35 @@
 		<widget name="more_text" position="1635,150" size="225,50" backgroundColor="background" zPosition="4" transparent="1" text="MORE" font="Regular;26" valign="center" halign="center"/>
 	</screen>
 
+	<screen name="EPGvertical" title="Electronic Program Guide" position="fill" flags="wfNoBorder">
+		<panel name="BasicTemplate"/>
+		<panel name="KeyMenuInfoTemplate"/>
+		<widget source="Event" render="Label" position="30,100" size="1860,42" font="Regular;34" foregroundColor="secondFG" transparent="1">
+			<convert type="EventName">Name</convert>
+		</widget>
+		<widget source="Event" render="Label" position="30,150" size="1860,150" font="Regular;28" transparent="1" halign="block">
+			<convert type="EventName">FullDescription</convert>
+		</widget>
+		<widget name="list" position="0,0" size="0,100" itemHeight="20" font="Regular;0" enableWrapAround="0" zPosition="-10"/>
+		<widget name="lab1" position="30,600" size="1860,60" font="Regular;30" halign="center" valign="center" zPosition="20" backgroundColor="background"/>
+		<widget name="bouquetlist" position="30,315" size="600,600" itemHeight="45" font="Regular;30" zPosition="10" backgroundColor="background" foregroundColorSelected="foreground" backgroundColorSelected="un33333a" scrollbarMode="showNever"/>
+		<widget name="Active1" position="30,315" size="360,42" backgroundColor="selectedBG" zPosition="1"/>
+		<widget name="Active2" position="405,315" size="360,42" backgroundColor="selectedBG" zPosition="1"/>
+		<widget name="Active3" position="780,315" size="360,42" backgroundColor="selectedBG" zPosition="1"/>
+		<widget name="Active4" position="1155,315" size="360,42" backgroundColor="selectedBG" zPosition="1"/>
+		<widget name="Active5" position="1530,315" size="360,42" backgroundColor="selectedBG" zPosition="1"/>
+		<widget name="currCh1" position="30,315" size="360,42" font="Regular;28" halign="center" valign="center" noWrap="1" transparent="1" zPosition="2"/>
+		<widget name="currCh2" position="405,315" size="360,42" font="Regular;28" halign="center" valign="center" noWrap="1" transparent="1" zPosition="2"/>
+		<widget name="currCh3" position="780,315" size="360,42" font="Regular;28" halign="center" valign="center" noWrap="1" transparent="1" zPosition="2"/>
+		<widget name="currCh4" position="1155,315" size="360,42" font="Regular;28" halign="center" valign="center" noWrap="1" transparent="1" zPosition="2"/>
+		<widget name="currCh5" position="1530,315" size="360,42" font="Regular;28" halign="center" valign="center" noWrap="1" transparent="1" zPosition="2"/>
+		<widget name="list1" position="30,365" size="360,645" itemHeight="90" TimeFontVertical="Regular;26" EventFontVertical="Regular;28" TimeForegroundColor="secondFG" TimeBackgroundColor="background" PrimeTimeForegroundColor="foreground" PrimeTimeBackgroundColor="un33333a" backgroundColor="background" foregroundColor="foreground" backgroundColorSelected="selectedBG" foregroundColorSelected="selectedFG" scrollbarMode="showOnDemand"/>
+		<widget name="list2" position="405,365" size="360,645" itemHeight="90" TimeFontVertical="Regular;26" EventFontVertical="Regular;28" TimeForegroundColor="secondFG" TimeBackgroundColor="background" PrimeTimeForegroundColor="foreground" PrimeTimeBackgroundColor="un33333a" backgroundColor="background" foregroundColor="foreground" backgroundColorSelected="selectedBG" foregroundColorSelected="selectedFG" scrollbarMode="showOnDemand"/>
+		<widget name="list3" position="780,365" size="360,645" itemHeight="90" TimeFontVertical="Regular;26" EventFontVertical="Regular;28" TimeForegroundColor="secondFG" TimeBackgroundColor="background" PrimeTimeForegroundColor="foreground" PrimeTimeBackgroundColor="un33333a" backgroundColor="background" foregroundColor="foreground" backgroundColorSelected="selectedBG" foregroundColorSelected="selectedFG" scrollbarMode="showOnDemand"/>
+		<widget name="list4" position="1155,365" size="360,645" itemHeight="90" TimeFontVertical="Regular;26" EventFontVertical="Regular;28" TimeForegroundColor="secondFG" TimeBackgroundColor="background" PrimeTimeForegroundColor="foreground" PrimeTimeBackgroundColor="un33333a" backgroundColor="background" foregroundColor="foreground" backgroundColorSelected="selectedBG" foregroundColorSelected="selectedFG" scrollbarMode="showOnDemand"/>
+		<widget name="list5" position="1530,365" size="360,645" itemHeight="90" TimeFontVertical="Regular;26" EventFontVertical="Regular;28" TimeForegroundColor="secondFG" TimeBackgroundColor="background" PrimeTimeForegroundColor="foreground" PrimeTimeBackgroundColor="un33333a" backgroundColor="background" foregroundColor="foreground" backgroundColorSelected="selectedBG" foregroundColorSelected="selectedFG" scrollbarMode="showOnDemand"/>
+	</screen>
+
 	<!-- EPG Search -->
 
 	<screen name="EPGSearch" title="EPG Search" position="fill" flags="wfNoBorder">
@@ -819,7 +848,7 @@
 		<panel name="PigTemplate"/>
 		<panel name="TextTemplate"/>
 		<widget name="list" position="780,100" size="1110,912" scrollbarMode="showOnDemand"/>
-		<widget name="description" position="30,613" size="720,256" zPosition="1" font="Regular;28"/>
+		<widget name="description" conditional="description" position="30,613" size="720,256" zPosition="1" font="Regular;28"/>
 	</screen>
 
 	<!-- Extensions menu -->
