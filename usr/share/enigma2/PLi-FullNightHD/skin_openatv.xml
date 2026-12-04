@@ -1,27 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <skin>
 	<screen name="OpenATVInformationTemplate">
+		<panel name="PigTemplate"/>
 		<widget name="information" position="780,105" size="1110,900" font="Regular;28" splitPosition="500" scrollbarMode="showOnDemand" transparent="1"/>
 	</screen>
 
 	<screen name="Information" position="fill" flags="wfNoBorder">
-		<panel name="PigLessTemplate"/>
+		<panel name="PigTemplate"/>
 		<panel name="OpenATVInformationTemplate"/>
 	</screen>
 
 	<screen name="InformationSystem" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
 		<panel name="Information"/>
 	</screen>
 
 	<screen name="InformationDistribution" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
 		<panel name="Information"/>
 	</screen>
 
 	<screen name="InformationCommit" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
 		<panel name="Information"/>
 	</screen>
 
 	<screen name="InformationDebug" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
 		<panel name="Information"/>
 	</screen>
 
