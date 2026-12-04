@@ -684,31 +684,22 @@
 		<widget name="infotext" position="30,105" size="1860,900" font="Fixed;24" scrollbarMode="showOnDemand" transparent="1"/>
 	</screen>
 
-	<screen name="QuickMenu" title="Quick Launch Menu" position="center,center" size="1740,900">
-		<eLabel position="0,0" size="1740,900" backgroundColor="secondBG" zPosition="-1"/>
-		<widget source="mainlist" render="Listbox" position="30,30" size="540,750" backgroundColor="background" foregroundColor="foreground" backgroundColorSelected="selectedBG" foregroundColorSelected="selectedFG" itemHeight="75" scrollbarMode="showOnDemand">
+	<screen name="QuickMenu" title="Quick Launch Menu" position="fill" flags="wfNoBorder">
+		<panel name="BasicTemplate"/>
+		<widget source="mainlist" render="Listbox" position="120,120" size="540,750" backgroundColor="background" foregroundColor="foreground" backgroundColorSelected="selectedBG" foregroundColorSelected="selectedFG" itemHeight="75" scrollbarMode="showOnDemand">
 			<template name="Default" fonts="Regular;30,Regular;24" itemWidth="540" itemHeight="75">
 				<text index="Name" position="18,3" size="500,36" font="0" verticalAlignment="center"/>
 				<text index="Summary" position="18,40" size="500,30" font="1" verticalAlignment="center"/>
 				<pixmap index="Image" position="480,12" size="42,42" alpha="blend" scale="centerScaled"/>
 			</template>
 		</widget>
-		<widget source="sublist" render="Listbox" position="600,30" size="540,750" backgroundColor="background" foregroundColor="foreground" backgroundColorSelected="selectedBG" foregroundColorSelected="selectedFG" itemHeight="75" scrollbarMode="showOnDemand">
+		<widget source="sublist" render="Listbox" position="690,120" size="540,750" backgroundColor="background" foregroundColor="foreground" backgroundColorSelected="selectedBG" foregroundColorSelected="selectedFG" itemHeight="75" scrollbarMode="showOnDemand">
 			<template name="Default" fonts="Regular;30,Regular;24" itemWidth="540" itemHeight="75">
 				<text index="Name" position="18,3" size="500,36" font="0" verticalAlignment="center"/>
 				<text index="Summary" position="18,40" size="500,30" font="1" verticalAlignment="center"/>
 			</template>
 		</widget>
-		<widget name="description" position="1170,30" size="540,750" font="Regular;28" halign="center" valign="center" transparent="1"/>
-		<widget source="key_red" render="Label" position="30,810" size="360,60" backgroundColor="red" font="Regular;28" halign="center" valign="center">
-			<convert type="ConditionalShowHide"/>
-		</widget>
-		<widget source="key_green" render="Label" position="420,810" size="360,60" backgroundColor="green" font="Regular;28" halign="center" valign="center">
-			<convert type="ConditionalShowHide"/>
-		</widget>
-		<widget source="key_yellow" render="Label" position="810,810" size="360,60" backgroundColor="yellow" font="Regular;28" halign="center" valign="center">
-			<convert type="ConditionalShowHide"/>
-		</widget>
+		<widget name="description" position="1260,120" size="540,750" font="Regular;28" halign="center" valign="center" transparent="1"/>
 	</screen>
 
 	<screen name="VideoSetup" title="Video Setup" position="fill" flags="wfNoBorder">
