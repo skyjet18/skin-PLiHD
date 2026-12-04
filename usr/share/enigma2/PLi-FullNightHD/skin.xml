@@ -2331,7 +2331,7 @@ self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth) // 2, orgpos.y() + 
 	<screen name="Satfinder" title="Satfinder" position="fill" flags="wfNoBorder">
 	<panel name="BasicTemplate"/>
 
-	<widget source="Frontend" render="Progress" pixmap="infobar/bar_big.png" position="30,150" size="1860,75" borderWidth="1" borderColor="un808888">
+	<widget source="Frontend" render="Progress" pixmap="infobar/bar_big.png" position="30,150" size="1860,75" borderWidth="1" borderColor="#00808888">
 		<convert type="FrontendInfo">SNR</convert>
 	</widget>
 	<eLabel text="SNR:" position="37,150" size="150,75" valign="center" backgroundColor="darkgrey" borderWidth="1" transparent="1" font="Regular;52"/>
@@ -2339,7 +2339,7 @@ self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth) // 2, orgpos.y() + 
 		<convert type="FrontendInfo">SNR</convert>
 	</widget>
 
-	<widget source="Frontend" render="Progress" pixmap="infobar/bar_big.png" position="30,240" size="1860,75" borderWidth="1" borderColor="un808888">
+	<widget source="Frontend" render="Progress" pixmap="infobar/bar_big.png" position="30,240" size="1860,75" borderWidth="1" borderColor="#00808888">
 		<convert type="FrontendInfo">AGC</convert>
 	</widget>
 	<eLabel text="AGC:" position="37,240" size="150,75" valign="center" backgroundColor="darkgrey" borderWidth="1" transparent="1" font="Regular;52"/>
@@ -2368,6 +2368,8 @@ self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth) // 2, orgpos.y() + 
 	</widget>
 
 	<widget name="config" position="450,360" size="1440,643" itemHeight="49" font="Regular;40" transparent="1" enableWrapAround="1" scrollbarMode="showOnDemand"/>
+	<widget name="HelpWindow" conditional="HelpWindow" position="76,615" size="1,1" alphatest="blend" transparent="1" zPosition="1"/>
+	<widget name="header" conditional="header" position="0,0" size="0,0" font="Regular;28"/>
 	<widget name="introduction" position="0,0" size="0,0" zPosition="0"/>
 	</screen>
 
