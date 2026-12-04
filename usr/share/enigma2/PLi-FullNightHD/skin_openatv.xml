@@ -86,6 +86,418 @@
 		<widget name="list" position="780,100" size="1110,912" itemHeight="45" font="Regular;30" scrollbarMode="showOnDemand"/>
 	</screen>
 
+	<screen name="CCcamInfoMain" title="CCcam Info" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="menu" position="780,100" size="1110,912" itemHeight="46" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="CCcamInfoEcmInfoSelection" title="CCcam ECM Info" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="list" position="780,100" size="1110,912" itemHeight="45" font="Regular;30" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="CCcamInfoInfoScreen" title="CCcam Info" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="text" position="780,100" size="1110,912" font="Regular;28" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="CCcamInfoSubMenu" title="CCcam Info" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="info" position="30,540" size="720,420" font="Regular;28" transparent="1"/>
+		<widget name="list" position="780,100" size="1110,912" itemHeight="45" font="Regular;30" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="CCcamInfoServerMenu" title="CCcam Server Info" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="info" position="30,540" size="720,420" font="Regular;28" transparent="1"/>
+		<widget name="list" position="780,100" size="1110,912" itemHeight="46" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="CCcamInfoRemoteBoxMenu" title="CCcam Remote Info" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="list" position="780,100" size="1110,912" itemHeight="45" font="Regular;30" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="CCcamInfoShareInfo" title="CCcam Share Info" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="list" position="780,100" size="1110,900" itemHeight="105" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="CCcamInfoConfigSwitcher" title="CCcam Config Switcher" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="list" position="780,100" size="1110,912" itemHeight="46" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="CCcamInfoMenuConfig" title="CCcam Info Config" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="list" position="780,100" size="1110,912" itemHeight="46" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="CCcamShareViewMenu" title="CCcam Share Menu" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="title" position="30,540" size="720,150" font="Regular;28" transparent="1"/>
+		<widget name="uphops" position="30,710" size="720,45" font="Regular;28" transparent="1"/>
+		<widget name="cards" position="30,755" size="720,45" font="Regular;28" transparent="1"/>
+		<widget name="providers" position="30,800" size="720,45" font="Regular;28" transparent="1"/>
+		<widget name="reshare" position="30,845" size="720,45" font="Regular;28" transparent="1"/>
+		<widget name="list" position="780,100" size="1110,912" itemHeight="46" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="IceTVFormTemplate">
+		<panel name="PigTemplate"/>
+		<widget name="banner" conditional="banner" position="30,540" size="720,360" font="Regular;28" halign="center" valign="center" transparent="1"/>
+		<widget name="instructions" position="780,100" size="1110,220" font="Regular;28" transparent="1"/>
+		<widget name="config" conditional="config" position="780,340" size="1110,520" itemHeight="45" font="Regular;30" scrollbarMode="showOnDemand"/>
+		<widget name="description" conditional="description" position="780,880" size="1110,120" font="Regular;26" transparent="1"/>
+		<widget name="HelpWindow" conditional="HelpWindow" position="76,615" size="1,1" alphatest="blend" transparent="1" zPosition="1"/>
+	</screen>
+
+	<screen name="IceTVServerSetup" title="IceTV - Service selection" position="fill" flags="wfNoBorder">
+		<panel name="IceTVFormTemplate"/>
+	</screen>
+
+	<screen name="IceTVUserTypeScreen" title="IceTV - Account selection" position="fill" flags="wfNoBorder">
+		<panel name="IceTVFormTemplate"/>
+		<widget name="title" position="780,325" size="1110,45" font="Regular;32" foregroundColor="secondFG" transparent="1"/>
+		<widget name="menu" position="780,385" size="1110,450" itemHeight="45" font="Regular;30" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="IceTVNewUserSetup" title="IceTV - User Information" position="fill" flags="wfNoBorder">
+		<panel name="IceTVFormTemplate"/>
+	</screen>
+
+	<screen name="IceTVRegionSetup" title="IceTV - Region" position="fill" flags="wfNoBorder">
+		<panel name="IceTVFormTemplate"/>
+		<widget name="error" position="780,340" size="1110,520" font="Regular;28" backgroundColor="background" zPosition="2"/>
+	</screen>
+
+	<screen name="IceTVNeedPassword" title="IceTV - Password required" position="fill" flags="wfNoBorder">
+		<panel name="IceTVFormTemplate"/>
+	</screen>
+
+	<screen name="IceTVLogin" title="IceTV - Login" position="fill" flags="wfNoBorder">
+		<panel name="BasicTemplate"/>
+		<widget name="instructions" position="30,105" size="1860,150" font="Regular;30" transparent="1"/>
+		<widget name="qrcode" position="780,270" size="360,360" alphatest="blend" scale="1"/>
+		<widget name="message" position="30,660" size="1860,330" font="Regular;28" halign="center" transparent="1"/>
+		<widget name="error" position="30,270" size="1860,360" font="Regular;28" backgroundColor="background" zPosition="2"/>
+	</screen>
+
+	<screen name="IceTVMain" title="IceTV - Setup" position="fill" flags="wfNoBorder">
+		<panel name="ChoiceBox"/>
+	</screen>
+
+	<screen name="IceTVLogView" title="Log" position="fill" flags="wfNoBorder">
+		<panel name="BasicTemplate"/>
+		<widget name="text" position="30,100" size="1860,912" font="Fixed;24" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="TimerOverviewBase">
+		<panel name="PigTemplate"/>
+		<panel name="KeyInfoTemplate"/>
+		<widget name="description" position="30,540" size="720,420" font="Regular;30" transparent="1"/>
+		<widget name="timerlist" position="780,100" size="1110,912" itemHeight="76" topHeight="42" bottomHeight="32" timerNameFont="Regular;32" statusFont="Regular;28" detailFont="Regular;26" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="RecordTimerOverview" title="RecordTimer Overview" position="fill" flags="wfNoBorder">
+		<panel name="TimerOverviewBase"/>
+	</screen>
+
+	<screen name="ConflictTimerOverview" title="Timer Conflicts" position="fill" flags="wfNoBorder">
+		<panel name="TimerOverviewBase"/>
+	</screen>
+
+	<screen name="SchedulerOverview" title="Scheduler Overview" position="fill" flags="wfNoBorder">
+		<panel name="TimerOverviewBase"/>
+	</screen>
+
+	<screen name="HDMICECSetup" title="HDMI-CEC Settings" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<panel name="VKeyIconPanel"/>
+		<widget name="HelpWindow" conditional="HelpWindow" position="76,615" size="1,1" alphatest="blend" transparent="1" zPosition="1"/>
+		<widget name="config" position="780,100" size="1110,912" itemHeight="38" font="Regular;28" scrollbarMode="showOnDemand"/>
+		<widget name="description" position="30,540" size="720,300" font="Regular;30" transparent="1"/>
+		<widget source="current_address" render="Label" position="30,850" size="720,40" font="Regular;26" transparent="1"/>
+		<widget source="fixed_address" render="Label" position="30,895" size="720,40" font="Regular;26" transparent="1"/>
+		<widget name="footnote" position="30,940" size="720,35" font="Regular;26" transparent="1"/>
+	</screen>
+
+	<screen name="ParentalControlChangePin" title="Change PIN" position="fill" flags="wfNoBorder">
+		<panel name="Setup"/>
+	</screen>
+
+	<screen name="OSDCalibration" title="OSD Calibration Settings" position="fill" flags="wfNoBorder" backgroundColor="black">
+		<eRectangle position="0,0" size="1920,1080" borderColor="#00ff0000" backgroundColor="black" borderWidth="1"/>
+		<eRectangle position="25,25" size="1870,1030" borderColor="#0000ff00" backgroundColor="black" borderWidth="1" zPosition="1"/>
+		<eRectangle position="50,50" size="1820,980" borderColor="#00ffff00" backgroundColor="black" borderWidth="1" zPosition="2"/>
+		<eRectangle position="75,75" size="1770,930" borderColor="#000000ff" backgroundColor="black" borderWidth="1" zPosition="3"/>
+		<widget name="text" position="100,95" size="1720,150" font="Regular;30" foregroundColor="yellow" transparent="1" zPosition="4"/>
+		<widget name="config" position="300,280" size="1320,280" itemHeight="40" font="Regular;30" scrollbarMode="showOnDemand" zPosition="4"/>
+		<widget name="description" position="300,600" size="1320,150" font="Regular;30" transparent="1" zPosition="4"/>
+		<widget name="footnote" position="300,760" size="1320,50" font="Regular;26" transparent="1" zPosition="4"/>
+		<widget name="HelpWindow" conditional="HelpWindow" position="100,800" size="1,1" alphatest="blend" transparent="1" zPosition="4"/>
+		<widget source="key_red" conditional="key_red" render="Label" position="100,900" size="300,55" font="Regular;28" backgroundColor="red" halign="center" valign="center" zPosition="4">
+			<convert type="ConditionalShowHide"/>
+		</widget>
+		<widget source="key_green" conditional="key_green" render="Label" position="420,900" size="300,55" font="Regular;28" backgroundColor="green" halign="center" valign="center" zPosition="4">
+			<convert type="ConditionalShowHide"/>
+		</widget>
+		<widget source="key_yellow" conditional="key_yellow" render="Label" position="740,900" size="300,55" font="Regular;28" backgroundColor="yellow" halign="center" valign="center" zPosition="4">
+			<convert type="ConditionalShowHide"/>
+		</widget>
+	</screen>
+
+	<screen name="EventViewSimple" title="Event View" position="fill" flags="wfNoBorder">
+		<panel name="SelectionTemplate"/>
+		<panel name="KeyMenuInfoTemplate"/>
+		<widget name="channel" position="30,540" size="720,45" font="Regular;32" transparent="1"/>
+		<widget name="datetime" position="30,600" size="480,45" font="Regular;30" transparent="1"/>
+		<widget name="duration" position="30,660" size="720,45" font="Regular;30" transparent="1"/>
+		<widget name="epg_description" position="780,100" size="1110,912" font="Regular;30" scrollbarMode="showOnDemand"/>
+		<widget name="FullDescription" position="0,0" size="1,1" font="Regular;12" zPosition="-10"/>
+	</screen>
+
+	<screen name="InfoBarEventView" position="0,0" size="1920,660" backgroundColor="transparent" flags="wfNoBorder">
+		<eLabel position="30,30" size="1860,600" backgroundColor="infobarBG" zPosition="-1"/>
+		<widget name="channel" position="60,50" size="1200,55" font="Regular;38" foregroundColor="secondFG" transparent="1"/>
+		<widget name="datetime" position="1290,50" size="540,45" font="Regular;28" halign="right" transparent="1"/>
+		<widget name="duration" position="1290,100" size="540,40" font="Regular;28" halign="right" transparent="1"/>
+		<widget name="epg_description" position="60,150" size="1800,450" font="Regular;30" scrollbarMode="showOnDemand" transparent="1"/>
+		<widget name="FullDescription" position="0,0" size="1,1" font="Regular;12" zPosition="-10"/>
+	</screen>
+
+	<screen name="RecordTimerQuestion" title="Select action" position="center,center" size="750,300" backgroundColor="background" flags="wfNoBorder">
+		<widget name="text" position="20,15" size="710,65" font="Regular;28" transparent="1"/>
+		<widget name="list" position="20,90" size="710,200" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="MessageBoxModal" title="Message" position="fill" flags="wfNoBorder">
+		<panel name="MessageBox"/>
+	</screen>
+
+	<screen name="NumberZapPicon" title="Channel" position="150,67" size="900,180" backgroundColor="transparent" flags="wfNoBorder">
+		<eLabel position="0,0" size="900,180" backgroundColor="infobarBG" zPosition="-1"/>
+		<widget name="channel" position="30,15" size="180,60" font="Regular;36" valign="center" transparent="1"/>
+		<widget name="number" position="210,15" size="200,60" font="Regular;36" valign="center" transparent="1"/>
+		<widget name="servicenumber" conditional="servicenumber" position="0,0" size="1,1" font="Regular;1" zPosition="-10"/>
+		<widget name="servicename" position="30,90" size="630,65" font="Regular;32" valign="center" transparent="1"/>
+		<widget source="Service" render="Picon" position="680,20" size="180,120" alphatest="blend">
+			<convert type="ServiceName">Reference</convert>
+		</widget>
+	</screen>
+
+	<screen name="Screensaver" position="fill" backgroundColor="black" flags="wfNoBorder">
+		<widget name="picture" pixmap="../distro-logo.png" position="30,30" size="460,80" alphatest="blend"/>
+	</screen>
+
+	<screen name="SeekBar" position="center,45" size="1200,90" backgroundColor="infobarBG" flags="wfNoBorder">
+		<widget name="target" position="20,20" size="150,45" font="Regular;30" halign="right" valign="center" transparent="1"/>
+		<widget source="session.CurrentService" render="PositionGauge" position="190,30" size="820,25" transparent="1">
+			<convert type="ServicePosition">Gauge</convert>
+		</widget>
+		<widget name="cursor" pixmap="position_arrow.png" position="0,0" size="12,27" alphatest="blend" zPosition="2"/>
+		<widget name="length" position="1030,20" size="150,45" font="Regular;30" valign="center" transparent="1"/>
+	</screen>
+
+	<screen name="ChannelSelection_PIG" title="Channel Selection" position="fill" flags="wfNoBorder">
+		<panel name="ChannelSelectionTemplate"/>
+		<panel name="KeyMenuInfoTemplate"/>
+	</screen>
+
+	<screen name="SlimChannelSelection" title="Channel Selection" position="fill" flags="wfNoBorder">
+		<panel name="SimpleChannelSelection"/>
+	</screen>
+
+	<screen name="mySmallChannelSelection" title="Channel Selection" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="list" position="780,100" size="1110,912" serviceItemHeight="45" serviceNameFont="Regular;32" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="PluginBrowserGrid" title="Plugins" position="fill" flags="wfNoBorder">
+		<panel name="PluginBrowser"/>
+	</screen>
+
+	<screen name="PluginBrowserList" title="Plugins" position="fill" flags="wfNoBorder">
+		<panel name="PluginBrowser"/>
+	</screen>
+
+	<screen name="HistoryZapSelector" title="History Zap" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget source="menu" render="Listbox" position="780,100" size="1110,900" scrollbarMode="showOnDemand">
+			<templates>
+				<template name="Default" fonts="Regular;30,Regular;26,Regular;24" itemHeight="100">
+					<mode name="default">
+						<pixmap index="ServicePicon" position="10,15" size="120,70" alpha="blend" scale="centerScaled"/>
+						<text index="ServiceMarker" position="140,0" size="35,45" font="0" verticalAlignment="center"/>
+						<text index="ServiceName" position="180,0" size="900,38" font="0" verticalAlignment="center"/>
+						<text index="EventName" position="180,38" size="900,32" font="1" verticalAlignment="center"/>
+						<text index="EventDuration" position="180,70" size="900,28" font="2" verticalAlignment="center"/>
+					</mode>
+				</template>
+			</templates>
+		</widget>
+	</screen>
+
+	<screen name="RestorePlugins" title="Restore Plugins" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget source="menu" render="Listbox" position="780,100" size="1110,912" scrollbarMode="showOnDemand">
+			<convert type="TemplatedMultiContent">
+				{"template": [
+					MultiContentEntryPixmapAlphaBlend(pos=(10, 5), size=(36, 36), png=1, flags=BT_SCALE),
+					MultiContentEntryText(pos=(60, 0), size=(1030, 46), font=0, flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER, text=0)
+				], "fonts": [gFont("Regular", 30)], "itemHeight": 46}
+			</convert>
+		</widget>
+	</screen>
+
+	<screen name="MenuHorizontal" title="Menu" position="fill" flags="wfNoBorder" ignoreWidgets="menuimage">
+		<panel name="BasicTemplate"/>
+		<widget source="menu" render="Listbox" position="30,350" size="1860,180" listOrientation="horizontal" scrollbarMode="showNever">
+			<templates>
+				<template name="Default" fonts="Regular;32" itemHeight="160" itemWidth="360">
+					<mode name="default">
+						<text index="NumberText" position="0,0" size="360,160" font="0" horizontalAlignment="center" verticalAlignment="center" wrap="on"/>
+					</mode>
+					<mode name="text">
+						<text index="Text" position="0,0" size="360,160" font="0" horizontalAlignment="center" verticalAlignment="center" wrap="on"/>
+					</mode>
+					<mode name="number">
+						<text index="Number" position="0,5" size="360,40" font="0" horizontalAlignment="center" verticalAlignment="center"/>
+						<text index="Text" position="0,45" size="360,110" font="0" horizontalAlignment="center" verticalAlignment="center" wrap="on"/>
+					</mode>
+					<mode name="image">
+						<text index="Text" position="0,0" size="360,160" font="0" horizontalAlignment="center" verticalAlignment="center" wrap="on"/>
+					</mode>
+					<mode name="both">
+						<text index="Number" position="0,5" size="360,40" font="0" horizontalAlignment="center" verticalAlignment="center"/>
+						<text index="Text" position="0,45" size="360,110" font="0" horizontalAlignment="center" verticalAlignment="center" wrap="on"/>
+					</mode>
+				</template>
+			</templates>
+		</widget>
+		<widget source="description" render="Label" position="30,570" size="1860,250" font="Regular;30" halign="center" valign="center" transparent="1"/>
+		<panel name="KeyMenuInfoTemplate"/>
+	</screen>
+
+	<screen name="OpenATVWizardTemplate">
+		<panel name="BasicTemplate"/>
+		<panel name="KeyHelpLTemplate"/>
+		<panel name="RcPanel" position="1700,130" size="154,500"/>
+		<widget name="text" position="75,130" size="1550,260" font="Regular;32" valign="center" transparent="1"/>
+		<widget source="list" render="Listbox" position="75,420" size="1550,550" scrollbarMode="showOnDemand">
+			<convert type="TemplatedMultiContent">
+				{"template": [MultiContentEntryText(pos=(10, 0), size=(1510, 48), font=0, flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER, text=0)],
+				"fonts": [gFont("Regular", 30)], "itemHeight": 48}
+			</convert>
+		</widget>
+		<widget name="config" position="75,420" size="1550,550" itemHeight="45" font="Regular;30" scrollbarMode="showOnDemand" zPosition="1"/>
+		<widget name="HelpWindow" conditional="HelpWindow" position="75,600" size="1,1" alphatest="blend" zPosition="2"/>
+	</screen>
+
+	<screen name="WizardStart" title="Start Wizard" position="fill" flags="wfNoBorder" ignoreWidgets="wizard">
+		<panel name="OpenATVWizardTemplate"/>
+	</screen>
+
+	<screen name="WizardVideo" title="Video Wizard" position="fill" flags="wfNoBorder">
+		<panel name="OpenATVWizardTemplate"/>
+	</screen>
+
+	<screen name="LocaleWizard" title="Locale/Language Selection" position="fill" flags="wfNoBorder">
+		<panel name="BasicTemplate"/>
+		<panel name="KeyHelpLTemplate"/>
+		<panel name="RcPanel" position="1700,130" size="154,500"/>
+		<widget name="text" position="75,130" size="1550,210" font="Regular;32" valign="center" transparent="1"/>
+		<widget name="icons" position="0,0" size="30,27" pixmaps="icons/lock_off.png,icons/lock_on.png,icons/lock_error.png" alphatest="blend"/>
+		<widget source="locales" render="Listbox" position="75,360" size="1550,620" scrollbarMode="showOnDemand">
+			<templates>
+				<template name="Default" fonts="Regular;30" itemHeight="48">
+					<mode name="default">
+						<pixmap index="Flag" position="10,8" size="60,30" alpha="blend" scale="centerScaled"/>
+						<text index="Native" position="90,0" size="500,48" font="0" verticalAlignment="center"/>
+						<text index="Name" position="600,0" size="600,48" font="0" verticalAlignment="center"/>
+						<text index="Locale" position="1220,0" size="200,48" font="0" verticalAlignment="center"/>
+					</mode>
+				</template>
+			</templates>
+		</widget>
+	</screen>
+
+	<screen name="IpkgInstaller" title="Install extensions" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget source="introduction" render="Label" position="30,540" size="720,180" font="Regular;28" transparent="1"/>
+		<widget name="list" position="780,100" size="1110,912" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="PackageFeedSelection" title="Package Feed Selection" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="feeds" position="780,100" size="1110,912" itemHeight="45" font="Regular;30" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="PackageFeedEditor" title="Package Feed Editor" position="fill" flags="wfNoBorder">
+		<panel name="VirtualKeyBoard"/>
+	</screen>
+
+	<screen name="uShareSelection" title="Select Folders" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="checkList" position="780,100" size="1110,912" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="RunSoftwareUpdate" title="Software Update" position="fill" flags="wfNoBorder">
+		<panel name="BasicTemplate"/>
+		<widget name="update" position="30,105" size="1860,855" font="Regular;28" scrollbarMode="showOnDemand"/>
+		<widget name="activity" position="30,985" size="1860,8"/>
+	</screen>
+
+	<screen name="TaskView" title="Task View" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget source="name" render="Label" position="780,105" size="1110,55" font="Regular;34" foregroundColor="secondFG"/>
+		<widget source="task" render="Label" position="780,190" size="1110,55" font="Regular;30"/>
+		<widget source="progress" render="Progress" position="780,280" size="1110,45" borderWidth="2"/>
+		<widget source="progress" render="Label" position="780,280" size="1110,45" font="Regular;28" halign="center" valign="center" transparent="1" zPosition="2">
+			<convert type="ProgressToText"/>
+		</widget>
+		<widget source="status" render="Label" position="780,350" size="1110,55" font="Regular;30"/>
+		<widget name="config" position="780,435" size="1110,45" itemHeight="45" font="Regular;30"/>
+	</screen>
+
+	<screen name="Processing" title="Processing" position="center,center" size="1050,180" backgroundColor="background" zPosition="99" flags="wfNoBorder">
+		<widget name="progress" position="30,30" size="990,30"/>
+		<widget name="description" position="30,80" size="990,70" font="Regular;28" halign="center" valign="center"/>
+	</screen>
+
+	<screen name="installedPlugins" title="Install Plugins" position="center,center" size="1050,180" flags="wfNoBorder">
+		<eLabel position="0,0" size="1050,180" backgroundColor="background" zPosition="-1"/>
+		<widget name="label" position="30,30" size="990,120" font="Regular;28" halign="center" valign="center"/>
+	</screen>
+
+	<screen name="RestartNetwork" title="Restart Network" position="center,center" size="1050,180" flags="wfNoBorder">
+		<eLabel position="0,0" size="1050,180" backgroundColor="background" zPosition="-1"/>
+		<widget name="label" conditional="label" position="30,30" size="990,120" font="Regular;28" halign="center" valign="center"/>
+	</screen>
+
+	<screen name="XMLHelp" title="Help" position="fill" flags="wfNoBorder">
+		<panel name="BasicTemplate"/>
+		<widget name="heading" position="30,105" size="1860,50" font="Regular;32" foregroundColor="secondFG" transparent="1"/>
+		<widget name="detailtext" position="30,170" size="1860,840" font="Regular;28" scrollbarMode="showOnDemand" transparent="1"/>
+	</screen>
+
+	<screen name="UserManual" title="User Manual" position="fill" flags="wfNoBorder">
+		<panel name="BasicTemplate"/>
+		<widget name="qrcode" position="660,130" size="600,600"/>
+		<widget name="text" position="30,760" size="1860,200" font="Regular;30" halign="center" valign="center" transparent="1"/>
+	</screen>
+
+	<screen name="AutoVideoModeLabel" position="150,67" size="900,150" backgroundColor="transparent" flags="wfNoBorder">
+		<widget name="content" position="0,0" size="900,65" font="Regular;36" borderColor="black" borderWidth="2" transparent="1"/>
+		<widget name="restxt" position="0,70" size="900,65" font="Regular;32" borderColor="black" borderWidth="2" transparent="1"/>
+	</screen>
+
+	<screen name="HideVBILine" position="0,0" size="1920,3" backgroundColor="black" flags="wfNoBorder"/>
+
+	<screen name="VideoFinetune" position="fill" flags="wfNoBorder">
+		<widget source="Canvas" render="Canvas" position="fill" zPosition="2"/>
+	</screen>
+
 	<screen name="OpenATVInformationTemplate">
 		<panel name="PigTemplate"/>
 		<widget name="information" position="780,105" size="1110,900" font="Regular;28" splitPosition="500" scrollbarMode="showOnDemand" transparent="1"/>
