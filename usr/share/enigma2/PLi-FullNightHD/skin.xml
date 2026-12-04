@@ -111,6 +111,8 @@
 		<parameter name="VirtualKeyBoardShiftColors" value="0x00ffffff,0x00ffffff,0x0000ffff,0x00ff00ff"/>
 		<parameter name="VirtualKeyboardNative" value="1"/>
 		<parameter name="VirtualKeyboardNativeIcons" value="0x232b,0x2326,0x21b5,0x2715,0x21e4,0x21e5,0x2190,0x25ce,0x2192,0x21e7,0x2423,0x21e5,0x2715"/>
+		<parameter name="SelectionListDescr" value="50,0,1000,45"/>
+		<parameter name="SelectionListLock" value="2,5,34,32"/>
 		<parameter name="ImsSelectionListDescr" value="46,4,1000,45"/>
 		<parameter name="ImsSelectionListLock" value="0,2,36,36"/>
 		<parameter name="FcFileListIcon" value="10,4,30,30"/>
