@@ -38,6 +38,7 @@
 		<alias name="PartnerBoxChannelEPGList0" font="Regular" size="32" height="38"/>
 		<alias name="PartnerBoxChannelEPGList1" font="Regular" size="24"/>
 		<alias name="VirtualKeyBoard" font="DejaVuSans" size="42" height="68"/>
+		<alias name="VirtualKeyboardIcons" font="DejaVuSans" size="36"/>
 		<alias name="HelpMenuList" font="Regular" size="30" height="45"/>
 		<alias name="HelpMenuListExt0" font="Regular" size="32" height="75"/>
 		<alias name="HelpMenuListExt1" font="Regular" size="28"/>
@@ -106,8 +107,10 @@
 		<parameter name="ChoicelistNameSingle" value="10,2,1000,42"/>
 		<parameter name="ExpandableListIcon" value="0,0,55,38"/>
 		<parameter name="ExpandableListDescr" value="55,2,1000,45"/>
-		<parameter name="VirtualKeyBoard" value="69,68"/>
+		<parameter name="VirtualKeyBoard" value="68,68"/>
 		<parameter name="VirtualKeyBoardShiftColors" value="0x00ffffff,0x00ffffff,0x0000ffff,0x00ff00ff"/>
+		<parameter name="VirtualKeyboardNative" value="1"/>
+		<parameter name="VirtualKeyboardNativeIcons" value="0x232b,0x2326,0x21b5,0x2715,0x21e4,0x21e5,0x2190,0x25ce,0x2192,0x21e7,0x2423,0x21e5,0x2715"/>
 		<parameter name="ImsSelectionListDescr" value="46,4,1000,45"/>
 		<parameter name="ImsSelectionListLock" value="0,2,36,36"/>
 		<parameter name="FcFileListIcon" value="10,4,30,30"/>
@@ -2467,8 +2470,8 @@ self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth) // 2, orgpos.y() + 
 		<ePixmap pixmap="buttons/key_info.png" alphatest="blend" position="82,1031" size="52,38"/>
 		<ePixmap pixmap="buttons/key_help.png" alphatest="blend" position="135,1031" size="52,38"/>
 		<widget name="prompt" position="868,180" size="954,35" font="Regular;30" noWrap="1" transparent="1"/>
-		<ePixmap pixmap="buttons/vkey_text.png" position="856,228" size="974,70" alphatest="blend" zPosition="-4"/>
-		<widget name="text" position="868,240" size="954,47" font="Regular;40" halign="right" noWrap="1" transparent="1"/>
+		<eLabel position="856,228" size="974,70" backgroundColor="un33333a" borderColor="grey" borderWidth="2" zPosition="1"/>
+		<widget name="text" position="868,240" size="954,47" font="Regular;40" halign="left" valign="center" noWrap="1" transparent="1" zPosition="2"/>
 		<widget name="list" position="868,305" size="952,340" backgroundColor="#001c2c5c" foregroundColor="window-fg" selectionDisabled="1" transparent="1"/>
 		<widget name="locale" position="868,660" size="800,25" font="Regular;20" transparent="1"/>
 		<widget name="mode" position="1746,660" size="60,25" font="Regular;20" halign="right" transparent="1" valign="center"/>
