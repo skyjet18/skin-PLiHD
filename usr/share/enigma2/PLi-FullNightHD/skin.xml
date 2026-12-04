@@ -17,7 +17,7 @@
 		<font name="Console" filename="tuxtxt.ttf" scale="100"/>
 		<font name="Fixed" filename="andale.ttf" scale="100"/>
 		<font name="DejaVuSans" filename="DejaVuSans.ttf" scale="100"/>
-		<alias name="ChoiceList" font="Regular" size="28" height="38"/>
+		<alias name="ChoiceList" font="Regular" size="30" height="46"/>
 		<alias name="TextNormal" font="Regular" size="28" height="38"/>
 		<alias name="ChoiceBoxDescription" font="Regular" size="22" height="25"/>
 		<alias name="FileList" font="Regular" size="28" height="38"/>
@@ -101,8 +101,9 @@
 		<parameter name="ConfigListSlider" value="22,3"/>
 		<parameter name="ConfigListSeperator" value="480"/>
 		<parameter name="EpgListSingle" value="60,220"/>
-		<parameter name="ChoicelistName" value="68,2,1000,36"/>
-		<parameter name="ChoicelistNameSingle" value="10,2,1000,36"/>
+		<parameter name="ChoicelistIcon" value="5,4,53,38"/>
+		<parameter name="ChoicelistName" value="68,2,1000,42"/>
+		<parameter name="ChoicelistNameSingle" value="10,2,1000,42"/>
 		<parameter name="ExpandableListIcon" value="0,0,55,38"/>
 		<parameter name="ExpandableListDescr" value="55,2,1000,45"/>
 		<parameter name="VirtualKeyBoard" value="69,68"/>
@@ -879,13 +880,13 @@
 	<screen name="SortbyChoiceBox" title="" position="fill" flags="wfNoBorder">
 		<panel name="ChoiceBox"/>
 		<ePixmap pixmap="icons/default.png" position="1838,108" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
-		<ePixmap pixmap="icons/newtop.png" position="1838,146" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
-		<ePixmap pixmap="icons/az.png" position="1838,184" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
-		<ePixmap pixmap="icons/faz.png" position="1838,222" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
-		<ePixmap pixmap="icons/shuffle.png" position="1838,260" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
-		<ePixmap pixmap="icons/oldtop.png" position="1838,298" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
-		<ePixmap pixmap="icons/za.png" position="1838,336" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
-		<ePixmap pixmap="icons/fza.png" position="1838,374" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
+		<ePixmap pixmap="icons/newtop.png" position="1838,154" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
+		<ePixmap pixmap="icons/az.png" position="1838,200" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
+		<ePixmap pixmap="icons/faz.png" position="1838,246" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
+		<ePixmap pixmap="icons/shuffle.png" position="1838,292" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
+		<ePixmap pixmap="icons/oldtop.png" position="1838,338" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
+		<ePixmap pixmap="icons/za.png" position="1838,384" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
+		<ePixmap pixmap="icons/fza.png" position="1838,430" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
 	</screen>
 
 	<!-- MovieoffChoiceBox -->
@@ -893,13 +894,13 @@
 	<screen name="MovieoffChoiceBox" title="Sorting" position="fill" flags="wfNoBorder">
 		<panel name="ChoiceBox"/>
 		<ePixmap pixmap="icons/ask.png" position="1838,108" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
-		<ePixmap pixmap="icons/movielist.png" position="1838,146" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
-		<ePixmap pixmap="icons/quit.png" position="1838,184" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
-		<ePixmap pixmap="icons/pause.png" position="1838,222" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
-		<ePixmap pixmap="icons/playlist.png" position="1838,260" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
-		<ePixmap pixmap="icons/playlistquit.png" position="1838,298" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
-		<ePixmap pixmap="icons/loop.png" position="1838,336" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
-		<ePixmap pixmap="icons/rep.png" position="1838,374" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
+		<ePixmap pixmap="icons/movielist.png" position="1838,154" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
+		<ePixmap pixmap="icons/quit.png" position="1838,200" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
+		<ePixmap pixmap="icons/pause.png" position="1838,246" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
+		<ePixmap pixmap="icons/playlist.png" position="1838,292" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
+		<ePixmap pixmap="icons/playlistquit.png" position="1838,338" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
+		<ePixmap pixmap="icons/loop.png" position="1838,384" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
+		<ePixmap pixmap="icons/rep.png" position="1838,430" zPosition="2" size="52,30" transparent="1" alphatest="blend"/>
 	</screen>
 
 	<!-- Hotkey -->
