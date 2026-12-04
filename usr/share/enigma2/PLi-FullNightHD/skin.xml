@@ -2164,7 +2164,6 @@
 		<widget name="text" position="100,12" size="780,0" font="Regular;32"/>
 		<widget name="icon" pixmaps="icons/input_question.png,icons/input_info.png,icons/input_warning.png,icons/input_error.png,icons/input_info.png" position="10,10" size="80,80" alphatest="blend" conditional="icon"/>
 		<widget name="list" position="150,150" size="720,570" itemHeight="38" font="Regular;28"/>
-		<widget name="autoresize" position="0,0" size="0,0" font="Regular;28" noWrap="1"/>
 	<applet type="onLayoutFinish">
 from enigma import eSize, ePoint
 titleheight = 30
