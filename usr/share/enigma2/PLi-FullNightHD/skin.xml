@@ -908,6 +908,19 @@
 
 	<!-- Hotkey -->
 
+	<screen name="ButtonSetup" position="fill" flags="wfNoBorder">
+		<panel name="PigTemplate"/>
+		<widget name="description" position="30,550" size="720,380" font="Regular;30" valign="top" transparent="1"/>
+		<widget name="list" position="780,100" size="1110,598" scrollbarMode="showOnDemand"/>
+		<eLabel position="780,713" size="1110,2" backgroundColor="grey"/>
+		<widget name="choosen" position="780,730" size="1110,276" scrollbarMode="showOnDemand"/>
+	</screen>
+
+	<screen name="ButtonSetupSelect" position="fill" flags="wfNoBorder">
+		<panel name="ButtonSetup"/>
+		<panel name="KeyChannelTemplate"/>
+	</screen>
+
 	<screen name="HotkeySetup" title="" position="fill" flags="wfNoBorder">
 		<panel name="PigTemplate"/>
 		<widget name="list" position="780,100" size="1110,874" scrollbarMode="showOnDemand"/>
