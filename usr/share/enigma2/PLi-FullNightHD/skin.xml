@@ -100,6 +100,7 @@
 	<parameters>
 		<parameter name="ConfigListSlider" value="22,3"/>
 		<parameter name="ConfigListSeperator" value="480"/>
+		<parameter name="EpgListSingle" value="60,220"/>
 		<parameter name="ChoicelistName" value="68,2,1000,36"/>
 		<parameter name="ChoicelistNameSingle" value="10,2,1000,36"/>
 		<parameter name="ExpandableListIcon" value="0,0,55,38"/>
@@ -356,11 +357,11 @@
 		<panel name="SelectionTemplate"/>
 		<panel name="KeyMenuTemplate"/>
 		<panel name="KeyInfoTemplate"/>
-		<widget name="list" position="780,100" size="1110,912" itemHeight="38" setEventItemFont="Regular;32" setColWidths="120,220" setColGap="40" setIconDistance="10" transparent="1" scrollbarMode="showOnDemand"/>
+		<widget name="list" position="780,100" size="1110,912" itemHeight="38" EventFontSingle="Regular;32" transparent="1" scrollbarMode="showOnDemand"/>
 		<widget source="Service" render="Label" position="30,525" size="720,30" foregroundColor="transponderinfo" font="Regular;26" valign="center" halign="center" transparent="1" zPosition="1">
 			<convert type="TransponderInfo"/>
 		</widget>
-		<widget source="Rating" render="Label" position="30,565" size="720,30" transparent="1" zPosition="1" foregroundColor="blue" font="Regular;26" halign="left">
+		<widget source="Event" render="Label" position="30,565" size="720,30" transparent="1" zPosition="1" foregroundColor="blue" font="Regular;26" halign="left">
 			<convert type="EventName">Rating</convert>
 		</widget>
 		<widget source="Event" render="Label" position="30,605" size="720,35" foregroundColor="secondFG" font="Regular;32" transparent="1">
@@ -394,8 +395,12 @@
 	<screen name="EventView" title="Eventview" position="fill" flags="wfNoBorder">
 		<panel name="SelectionTemplate"/>
 		<panel name="KeyMenuTemplate"/>
-		<widget name="epg_eventname" position="780,100" size="1110,70" transparent="1" font="Regular;30" halign="left" foregroundColor="foreground"/>
-		<widget name="FullDescription" position="780,176" size="1110,836" transparent="1" font="Regular;30" halign="block"/>
+		<widget name="epg_description" position="780,100" size="1110,912" transparent="1" font="Regular;30" halign="block"/>
+		<widget name="FullDescription" position="0,0" size="1,1" transparent="1" font="Regular;12"/>
+		<widget name="red" pixmap="buttons/red.png" position="192,1032" size="34,34" zPosition="1" alphatest="blend"/>
+		<widget name="green" pixmap="buttons/green.png" position="628,1032" size="34,34" zPosition="1" alphatest="blend"/>
+		<widget name="yellow" pixmap="buttons/yellow.png" position="1064,1032" size="34,34" zPosition="1" alphatest="blend"/>
+		<widget name="blue" pixmap="buttons/blue.png" position="1500,1032" size="34,34" zPosition="1" alphatest="blend"/>
 		<widget source="Service" render="Label" position="30,525" size="720,30" foregroundColor="transponderinfo" font="Regular;26" valign="center" halign="center" transparent="1" zPosition="1">
 			<convert type="TransponderInfo"/>
 		</widget>
@@ -453,9 +458,7 @@
 		<panel name="SelectionTemplate"/>
 		<panel name="KeyChannelTemplate"/>
 		<panel name="KeyMenuTemplate"/>
-		<widget name="list" position="780,100" size="1110,912" itemHeight="38" setEventItemFont="Regular;32" setEventTimeFont="Regular;32"
-            setColWidths="120,220" setColGap="40" setIconDistance="-5" setPiconSize="50,30" setPiconDistance="0" setPboxDistance="80"
-            backgroundColor="background" transparent="1" scrollbarMode="showOnDemand"/>
+		<widget name="list" position="780,100" size="1110,912" itemHeight="38" EventFontSingle="Regular;32" backgroundColor="background" transparent="1" scrollbarMode="showOnDemand"/>
 		<widget source="Service" render="Label" position="30,525" size="720,30" foregroundColor="transponderinfo" font="Regular;26" valign="center" halign="left" transparent="1" zPosition="1">
 			<convert type="TransponderInfo"></convert>
 		</widget>
