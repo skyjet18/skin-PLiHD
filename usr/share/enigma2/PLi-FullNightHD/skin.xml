@@ -1225,7 +1225,11 @@
 	<screen flags="wfNoBorder" name="AudioSelection" position="fill" title="Audio">
 		<panel name="PigTemplate"/>
 		<panel name="KeyMenuTemplate"/>
-		<widget name="config" position="900,105" size="990,180" itemHeight="45" font="Regular;32" scrollbarMode="showOnDemand"/>
+		<widget name="key_left" conditional="key_left" pixmap="buttons/key_left.png" position="810,476" size="53,38" alphatest="blend"/>
+		<widget name="key_right" conditional="key_right" pixmap="buttons/key_right.png" position="868,476" size="53,38" alphatest="blend"/>
+		<widget name="switchdescription" conditional="switchdescription" position="930,471" size="960,48" font="Regular;28" valign="center" transparent="1"/>
+		<widget name="HelpWindow" conditional="HelpWindow" position="76,615" size="1,1" alphatest="blend" transparent="1" zPosition="1"/>
+		<widget name="config" position="900,105" size="990,360" itemHeight="45" font="Regular;32" scrollbarMode="showOnDemand"/>
 		<widget source="key_red" render="Pixmap" pixmap="buttons/red.png" position="810,110" size="34,34" alphatest="on">
 			<convert type="ConditionalShowHide"/>
 		</widget>
@@ -1238,7 +1242,7 @@
 		<widget source="key_blue" render="Pixmap" pixmap="buttons/blue.png" position="810,245" size="34,34" alphatest="on">
 			<convert type="ConditionalShowHide"/>
 		</widget>
-		<widget source="streams" render="Listbox" scrollbarMode="showOnDemand" position="810,300" size="1080,562" zPosition="3" transparent="1" >
+		<widget source="streams" render="Listbox" scrollbarMode="showOnDemand" position="810,525" size="1080,465" zPosition="3" transparent="1" >
 			<convert type="TemplatedMultiContent">
 				{"templates":
 					{"default": (37, [
