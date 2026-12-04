@@ -1527,26 +1527,27 @@
 
 	<!-- Auto Timer -->
 
-	<screen name="AutoTimerWizard" position="fill" flags="wfNoBorder">
+	<screen name="AutoTimerWizard" position="fill" flags="wfNoBorder" ignoreWidgets="wizard">
 		<panel name="PigTemplate"/>
 		<panel name="VKeyIconPanel"/>
-		<eLabel text="Welcome..." position="30,7" size="1830,75" backgroundColor="secondBG" transparent="1" zPosition="1" font="Regular;36" valign="center" halign="left"/>
-		<widget name="rc" position="1623,148" size="231,750" zPosition="10" pixmaps="rc.png,rcold.png" alphatest="on"/>
-		<widget name="text" position="780,105" size="830,495" font="Regular;32"/>
-		<ePixmap pixmap="buttons/red.png" position="815,485" size="34,34" alphatest="on"/>
-		<widget name="languagetext" position="877,486" size="165,38" font="Regular;34"/>
-		<widget source="list" render="Listbox" position="815,661" size="735,266" scrollbarMode="showOnDemand">
+		<panel name="RcPanel" position="1700,130" size="154,500"/>
+		<widget name="text" position="780,105" size="830,440" font="Regular;32"/>
+		<widget name="label" conditional="label" position="30,540" size="720,90" font="Regular;28" transparent="1"/>
+		<ePixmap conditional="languagetext" pixmap="buttons/red.png" position="30,650" size="34,34" alphatest="on"/>
+		<widget name="languagetext" conditional="languagetext" position="75,648" size="675,38" font="Regular;30"/>
+		<widget name="step" conditional="step" position="780,560" size="240,40" font="Regular;28" valign="center"/>
+		<widget name="stepslider" conditional="stepslider" position="1030,570" size="580,20" pixmap="window/progress.png"/>
+		<widget source="list" render="Listbox" position="780,630" size="830,350" scrollbarMode="showOnDemand">
 			<convert type="TemplatedMultiContent">
 				{
-				"template": [ MultiContentEntryText(pos = (0,0),size = (735,38),flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER,text = 0) ],
+				"template": [ MultiContentEntryText(pos = (0,0),size = (830,38),flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER,text = 0) ],
 				"fonts": [gFont("Regular",28)],
 				"itemHeight": 38
 				}
 			</convert>
 		</widget>
-		<widget name="config" position="30,655" size="720,266" itemHeight="38" font="Regular;28" transparent="1" zPosition="1" scrollbarMode="showOnDemand"/>
-		<widget name="wizard" pixmap="wizard.png" position="811,165" size="165,261" zPosition="10" alphatest="on"/>
-		<widget name="HelpWindow" pixmap="buttons/key_text.png" position="810,660" zPosition="1" size="1,1" transparent="1" alphatest="on"/>
+		<widget name="config" position="780,630" size="830,350" itemHeight="38" font="Regular;28" transparent="1" zPosition="1" scrollbarMode="showOnDemand"/>
+		<widget name="HelpWindow" conditional="HelpWindow" position="780,630" zPosition="1" size="1,1" transparent="1" alphatest="on"/>
 	</screen>
 
 	<screen name="AutoTimer" title="Auto Timer" position="fill" flags="wfNoBorder">
